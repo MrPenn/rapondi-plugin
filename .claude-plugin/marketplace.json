@@ -1,0 +1,14 @@
+{
+  "name": "rapondi-labs",
+  "description": "The Rapondi Labs plugin for Claude.",
+  "owner": {
+    "name": "Rapondi Labs"
+  },
+  "plugins": [
+    {
+      "name": "rapondi",
+      "source": "./",
+      "description": "Let Claude pay bills, set money aside and watch an account inside rules you set. Runs on simulated money."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "rapondi",
+  "displayName": "Rapondi Labs",
+  "version": "0.1.0",
+  "description": "Let Claude pay bills, set money aside and watch an account inside rules you set. Runs on simulated money.",
+  "author": { "name": "Rapondi Labs" }
+}

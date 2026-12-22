@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "rapondi": { "type": "http", "url": "https://rapondi-production.up.railway.app/mcp" }
+  }
+}
